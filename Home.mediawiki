@@ -1,0 +1,4 @@
+<h1>Rendre un objet onglet actif avec Bootstrap</h1>
+
+Il suffit d'utiliser la classe "active". La navbar étant composée d'éléments de listes il faut alors remplacer li par
+li class="active"
